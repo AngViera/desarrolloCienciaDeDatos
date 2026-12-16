@@ -8,4 +8,3 @@ Universidad del Valle · Introducción a la Ciencia de los Datos · Grupo 5.
 
 Fuente indicada: https://datos.cali.gov.co/dataset/reporte-de-accidentes-segun-tipo-ano-2018-al-2020
 
-Repositorio público: no incluir identificadores estudiantiles ni información personal. Los archivos históricos y resultados finales se incorporarán tras revisión.
