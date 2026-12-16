@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+datos/*.csv
+datos/*.parquet
+*.db
+proyecto2y3/datos_limpios.parquet
