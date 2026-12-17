@@ -1,6 +1,3 @@
-# Proyectos 2 y 3 — Preparación y modelado (RA2/RA3)
-Universidad del Valle · Grupo 5
-
 ## Continuidad
 El Proyecto 1 define el reporte vial y la dimensión de gravedad. Aquí se usa el mismo CSV original, se excluyen los reportes negativos y se construye la clasificación de siniestros confirmados: solo daños frente a lesionados o fallecidos. También se estudia la gravedad multiclase y la segmentación de intersecciones.
 
